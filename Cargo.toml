@@ -1,0 +1,9 @@
+[package]
+name = "sigmaos-tools-plain"
+version = "0.1.0"
+edition = "2021"
+authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
+description = "Omarchy plain text editor for configuration files and dotfiles"
+license = "MIT"
+
+[dependencies]
