@@ -3,7 +3,7 @@ name = "SigmaOS-tools-plain"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "tools-plain component"
+description = "tools plain component"
 upstream = []
 
 [contract]
