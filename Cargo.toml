@@ -4,6 +4,6 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
 description = "Omarchy plain text editor for configuration files and dotfiles"
-license = "MIT"
+license = "GPL-3.0-or-later"
 
 [dependencies]
