@@ -1,1 +1,5 @@
-# SigmaOS-tools-plain\n\nOmarchy's plain text editor for config files (omacom/plain parity).\n\nPart of the SigmaOS sovereign ecosystem.\n
+# SigmaOS-tools-plain
+
+Plain text editor for config files, part of the SigmaOS tool suite.
+
+Part of the SigmaOS sovereign ecosystem.
