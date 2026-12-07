@@ -126,6 +126,43 @@ impl TextBuffer {
     }
 }
 
+impl TextBuffer {
+    /// Load a file into the buffer; missing file yields an empty buffer
+    /// bound to that path.
+    pub fn load<P: AsRef<Path>>(path: P) -> std::io::Result<Self> {
+        let path = path.as_ref();
+        let mut buf = match std::fs::read_to_string(path) {
+            Ok(content) => Self::from_string(&content),
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => Self::new(),
+            Err(e) => return Err(e),
+        };
+        buf.set_path(path);
+        Ok(buf)
+    }
+
+    /// Save atomically: write to `<file>.tmp` then rename over the target.
+    pub fn save(&self) -> std::io::Result<()> {
+        let Some(path) = &self.file_path else {
+            return Err(std::io::Error::new(
+                std::io::ErrorKind::InvalidInput,
+                "buffer has no file path",
+            ));
+        };
+        let tmp = path.with_extension("tmp");
+        std::fs::write(&tmp, self.render_content())?;
+        std::fs::rename(&tmp, path)?;
+        Ok(())
+    }
+
+    /// Iterate lines with 1-based numbers.
+    pub fn lines(&self) -> impl Iterator<Item = (usize, &str)> {
+        self.lines
+            .iter()
+            .enumerate()
+            .map(|(i, l)| (i + 1, l.as_str()))
+    }
+}
+
 impl Default for TextBuffer {
     fn default() -> Self {
         Self::new()
