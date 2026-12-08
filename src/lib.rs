@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS Tools Plain - Configuration file text editor.
 //!
 //! Provides buffer management, line numbers, atomic saving, syntax detection,

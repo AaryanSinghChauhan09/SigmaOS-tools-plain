@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-plain — line-oriented text buffer CLI.
 //!
 //! Commands:
