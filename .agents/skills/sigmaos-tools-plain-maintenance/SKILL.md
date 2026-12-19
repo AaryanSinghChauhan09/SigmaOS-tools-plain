@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-plain-maintenance
-description: Maintain SigmaOS-tools-plain (system): tools plain component
+description: "Maintain SigmaOS-tools-plain (system): tools plain component"
 ---
 
 # SigmaOS-tools-plain Maintenance & Parity Skill
