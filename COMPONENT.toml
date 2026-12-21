@@ -3,7 +3,7 @@ name = "SigmaOS-tools-plain"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools plain component"
+description = "SigmaOS Tools Plain - Configuration file text editor"
 upstream = []
 
 [contract]
