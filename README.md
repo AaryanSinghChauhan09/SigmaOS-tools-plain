@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## CLI
+
+```
+usage: sigmaos-tools-plain view|set|ins|del|stats <file> ...
+```
+
 ## Next milestone
 
 Hardware and runtime integration
