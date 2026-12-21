@@ -7,7 +7,7 @@ description = "SigmaOS Tools Plain - Configuration file text editor"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-plain"]
 depends_on = []
 
 [maturity]
