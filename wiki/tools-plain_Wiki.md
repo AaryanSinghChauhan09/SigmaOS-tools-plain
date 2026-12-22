@@ -4,7 +4,7 @@ tools plain component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-plain`
 - **Maturity:** Implemented
 - **Language:** rust
 
