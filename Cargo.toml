@@ -3,7 +3,7 @@ name = "sigmaos-tools-plain"
 version = "0.1.0"
 edition = "2021"
 authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
-description = "SigmaOS plain text editor for configuration files and dotfiles"
+description = "SigmaOS Tools Plain - Configuration file text editor"
 license = "GPL-3.0-or-later"
 
 [dependencies]
