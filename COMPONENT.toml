@@ -3,7 +3,7 @@ name = "SigmaOS-tools-plain"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools Plain - Configuration file text editor"
+description = "Configuration file text editor"
 license = "GPL-3.0-or-later"
 upstream = []
 

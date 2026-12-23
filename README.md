@@ -1,6 +1,6 @@
 # SigmaOS-tools-plain
 
-- **Description:** SigmaOS Tools Plain - Configuration file text editor
+- **Description:** Configuration file text editor
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~339 non-empty LOC
 - **Tests:** `tests/` present
